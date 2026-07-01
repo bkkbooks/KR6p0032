@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6p0032/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 觀世音菩薩往生淨土本緣經
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X01/X01n0012.xml
+    old_id: X01n0012
+hash: sha256:55c033e9ea962031b1e9275407819392d117175a86a0f7bf0c34a1f52aafaa42

@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6p0032/v1
+canonical_location: https://kanripo.org/bkk/KR6p0032/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 觀世音菩薩往生淨土本緣經
+  identifiers:
+    alt_id:
+    - X01n0012
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X01/X01n0012.xml
+    old_id: X01n0012
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0032_000.yaml, hash: 'sha256:55c033e9ea962031b1e9275407819392d117175a86a0f7bf0c34a1f52aafaa42'}
+  - {seq: 1, filename: KR6p0032_001.yaml, hash: 'sha256:e9de1757b251744abb714a909bb6ec6a9c44faa3e70efa58f3da41ec8aa70753'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6p0032_001.markers.yaml, hash: 'sha256:a0b280fb6ef226dbe6427e335ee0a4b2ef55dfee5db044d9b11e87b7704e31fa'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6p0032_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 2523
+  label: 觀世音菩薩往生淨土本緣經
+  type: juan
+  level: 1
+hash: sha256:63586eb6571b60643937ff4c258d3d6e47a2f5436284e5b9bb50d3dfa7696abc
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
