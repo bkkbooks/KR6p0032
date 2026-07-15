@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6p0032/v1
 canonical_location: https://kanripo.org/bkk/KR6p0032/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 觀世音菩薩往生淨土本緣經
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6p0032_000.yaml, hash: 'sha256:55c033e9ea962031b1e9275407819392d117175a86a0f7bf0c34a1f52aafaa42'}
-  - {seq: 1, filename: KR6p0032_001.yaml, hash: 'sha256:2c440d90f812aa1fa956de1fc68c34a6ff64f338200e3f97a23a6970c8f6b3d9'}
+  - {seq: 1, filename: KR6p0032_001.yaml, hash: 'sha256:ff7a85d6e954d63abe955e50edb55cc75a5befa797e7cfc58142c5cc30ca0136'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6p0032_000.markers.yaml, hash: 'sha256:ae6b27da98ae939b0438816336130c38ce648f699b29636cbd8ce875d16ac169'}
-  - {seq: 1, role: markers, filename: assets/KR6p0032_001.markers.yaml, hash: 'sha256:050121edb4e3fb096874f9d5fc834150da93eefe91d21e120482c8f41c5da7f7'}
+  - {seq: 1, role: markers, filename: assets/KR6p0032_001.markers.yaml, hash: 'sha256:f65c2920bdccd0180ade6ed8e8b7a79115b64b11280a89ce0ab5092cecd852fe'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 觀世音菩薩往生淨土本緣經
   type: juan
   level: 1
-hash: sha256:4b5b54a0e1c675584d4be51937ccd366d89a7d039838ba24bb99e4a2ea07ee1e
+hash: sha256:48c8edb3debf8628ab96a1aafda7a89db33d7b3532c041479326a9dacd954a8a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
